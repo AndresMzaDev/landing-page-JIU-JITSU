@@ -1,0 +1,19 @@
+{
+  "name": "jiujitsu-landing",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gsap": "^3.12.2",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "typescript": "^6.0.3",
+    "vite": "^5.0.0",
+    "vue-tsc": "^3.2.6"
+  }
+}
