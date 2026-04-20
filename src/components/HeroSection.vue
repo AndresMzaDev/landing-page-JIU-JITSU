@@ -88,7 +88,9 @@ onMounted(() => {
 
 <style scoped>
 #hero {
-  height: 100vh; position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  position: relative;
   display: flex; align-items: flex-end;
   background: var(--black); overflow: hidden;
 }
@@ -124,7 +126,7 @@ onMounted(() => {
   font-family: 'Bebas Neue', sans-serif;
   font-size: clamp(160px, 22vw, 340px);
   line-height: 0.85; color: transparent;
-  -webkit-text-stroke: 1px rgba(184,150,62,0.22);
+  -webkit-text-stroke: 1px rgba(16,36,74,0.22);
   pointer-events: none; white-space: nowrap; overflow: hidden; width: 100%;
   will-change: transform;
 }
@@ -166,7 +168,7 @@ em { color: var(--gold); font-style: normal; }
 }
 .scroll-line {
   width: 1px; height: 60px;
-  background: linear-gradient(to bottom, rgba(184,150,62,0.8), transparent);
+  background: linear-gradient(to bottom, rgba(16,36,74,0.8), transparent);
   position: relative; overflow: hidden;
 }
 .scroll-line::after {
@@ -188,8 +190,54 @@ em { color: var(--gold); font-style: normal; }
 .hero-corner--tr { top: 110px; right: 60px; }
 
 @media (max-width: 720px) {
-  .hero-content { flex-direction: column; gap: 40px; align-items: flex-start; padding: 0 20px 60px; }
-  .hero-right { text-align: left; }
-  .hero-corner { display: none; }
+  .hero-bg {
+    background-position: 56% center;
+  }
+  .hero-bg::after {
+    background:
+      linear-gradient(180deg, rgba(10,10,10,0.25) 0%, rgba(10,10,10,0.32) 38%, rgba(10,10,10,0.88) 100%);
+  }
+  .hero-content {
+    flex-direction: column;
+    gap: 28px;
+    align-items: flex-start;
+    padding: 0 20px 74px;
+  }
+  .hero-title {
+    width: 100%;
+    font-size: clamp(48px, 15.5vw, 64px);
+    line-height: 0.96;
+    letter-spacing: 0.01em;
+  }
+  .hero-right {
+    width: 100%;
+    max-width: none;
+    text-align: left;
+  }
+  .hero-sub {
+    max-width: 30rem;
+    margin-bottom: 22px;
+    font-size: 0.78rem;
+    letter-spacing: 0.11em;
+    line-height: 1.7;
+  }
+  .hero-bg-text {
+    font-size: clamp(112px, 36vw, 160px);
+    bottom: 0.08em;
+  }
+  .hero-scroll,
+  .hero-corner {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: clamp(42px, 14vw, 52px);
+  }
+  .hero-sub {
+    font-size: 0.73rem;
+    letter-spacing: 0.08em;
+  }
 }
 </style>

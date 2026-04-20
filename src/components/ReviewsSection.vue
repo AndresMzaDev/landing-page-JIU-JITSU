@@ -166,15 +166,15 @@ onUnmounted(() => {
   overflow-x: hidden;
   overflow-y: visible;
   background:
-    radial-gradient(circle at top left, rgba(184,150,62,0.08), transparent 28%),
-    linear-gradient(to bottom, rgba(184,150,62,0.03), transparent 20%);
+    radial-gradient(circle at top left, rgba(16,36,74,0.08), transparent 28%),
+    linear-gradient(to bottom, rgba(16,36,74,0.03), transparent 20%);
 }
 
 .reviews-ghost {
   position: absolute; top: 18px; right: -4%;
   font-family: 'Bebas Neue', sans-serif;
   font-size: clamp(96px, 15vw, 220px);
-  color: rgba(184,150,62,0.06);
+  color: rgba(16,36,74,0.06);
   pointer-events: none; white-space: nowrap;
   will-change: transform;
 }
@@ -192,7 +192,7 @@ onUnmounted(() => {
   padding: 36px 34px;
   border: 1px solid rgba(10,10,10,0.08);
   background:
-    linear-gradient(180deg, rgba(184,150,62,0.08), rgba(184,150,62,0.02) 46%, transparent),
+    linear-gradient(180deg, rgba(16,36,74,0.08), rgba(16,36,74,0.02) 46%, transparent),
     var(--white);
   box-shadow: 0 20px 60px rgba(10,10,10,0.06);
 }
@@ -272,7 +272,7 @@ onUnmounted(() => {
   left: 0;
   right: 0;
   height: 1px;
-  background: linear-gradient(to right, rgba(184,150,62,0.6), rgba(10,10,10,0.08));
+  background: linear-gradient(to right, rgba(16,36,74,0.6), rgba(10,10,10,0.08));
 }
 
 .reviews-stage__hint {
@@ -323,8 +323,8 @@ onUnmounted(() => {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at top right, rgba(184,150,62,0.14), transparent 38%),
-    linear-gradient(160deg, rgba(184,150,62,0.03), transparent 60%);
+    radial-gradient(circle at top right, rgba(16,36,74,0.14), transparent 38%),
+    linear-gradient(160deg, rgba(16,36,74,0.03), transparent 60%);
   opacity: 0;
   transition: opacity 0.5s;
 }
@@ -434,15 +434,42 @@ onUnmounted(() => {
     padding: 28px 24px;
   }
 
+  .reviews-score__stars,
+  .stars {
+    letter-spacing: 0.16em;
+  }
+
+  .reviews-theme,
+  .review-badge,
+  .review-author,
+  .review-source {
+    letter-spacing: 0.12em;
+  }
+
   .reviews-stage__hint {
     right: 20px;
+  }
+
+  .reviews-track {
+    gap: 16px;
+    padding-right: 20px;
+    scroll-snap-type: x mandatory;
   }
 
   .review-card,
   .review-card--featured {
     width: 84vw;
     min-height: 320px;
-    padding: 28px;
+    padding: 28px 24px;
+  }
+
+  .review-card__top {
+    align-items: flex-start;
+  }
+
+  .review-text {
+    font-size: 0.92rem;
+    line-height: 1.75;
   }
 }
 </style>

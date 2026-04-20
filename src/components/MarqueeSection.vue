@@ -78,9 +78,23 @@ onBeforeUnmount(() => {
 }
 .marquee-item {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.1rem; letter-spacing: 0.2em; color: var(--black); flex-shrink: 0;
+  font-size: 1.1rem; letter-spacing: 0.2em; color: var(--white); flex-shrink: 0;
   display: inline-flex; gap: 80px; align-items: center;
   will-change: transform;
 }
-.dot { color: rgba(0,0,0,0.3); }
+.dot { color: rgba(245,243,238,0.25); }
+
+@media (max-width: 640px) {
+  .marquee-section {
+    padding: 14px 0;
+  }
+  .marquee-track {
+    gap: 42px;
+  }
+  .marquee-item {
+    gap: 42px;
+    font-size: 0.95rem;
+    letter-spacing: 0.14em;
+  }
+}
 </style>

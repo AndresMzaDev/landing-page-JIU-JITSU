@@ -89,4 +89,40 @@ footer {
   color: rgba(245,243,238,0.25); text-decoration: none; transition: color 0.3s;
 }
 .socials a:hover { color: var(--gold); }
+
+@media (max-width: 900px) {
+  footer {
+    grid-template-columns: 1fr 1fr;
+    padding: 52px 20px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+  .socials {
+    flex-wrap: wrap;
+    gap: 14px 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  footer {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 44px 20px;
+  }
+  .footer-col h4 {
+    margin-bottom: 16px;
+  }
+  .footer-col a,
+  .copy {
+    overflow-wrap: anywhere;
+  }
+  .copy,
+  .socials a {
+    letter-spacing: 0.1em;
+    line-height: 1.6;
+  }
+}
 </style>

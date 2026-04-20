@@ -98,6 +98,16 @@ onMounted(() => {
 @media (max-width: 960px) {
   #programs { padding: var(--section-pad) 20px; }
   .programs-grid { grid-template-columns: 1fr; }
-  .section-header { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 48px;
+  }
+}
+@media (max-width: 520px) {
+  .programs-bg {
+    font-size: 36vw;
+  }
 }
 </style>

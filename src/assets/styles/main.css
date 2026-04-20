@@ -1,8 +1,8 @@
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 
 :root {
-  --gold: #b8963e;
-  --gold-bright: #d4af4f;
+  --gold: rgb(16, 36, 74);
+  --gold-bright: rgb(40, 68, 128);
   --black: #0a0a0a;
   --white: #f5f3ee;
   --gray: #888;
@@ -11,7 +11,10 @@
   --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
 }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
 
 body {
   background: var(--white);
@@ -24,29 +27,39 @@ body {
 }
 
 a { color: inherit; }
+img,
+svg,
+canvas,
+video {
+  max-width: 100%;
+}
 
 ::-webkit-scrollbar { width: 4px; }
 ::-webkit-scrollbar-track { background: var(--black); }
 ::-webkit-scrollbar-thumb { background: var(--gold); }
 
-::selection { background: var(--gold); color: var(--black); }
+::selection { background: var(--gold); color: var(--white); }
 
 /* buttons */
 .btn-primary {
   position: relative;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 12px;
   font-size: 0.75rem;
   letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: var(--black);
+  color: var(--white);
   background: var(--gold);
   padding: 16px 40px;
   text-decoration: none;
   overflow: hidden;
   isolation: isolate;
   will-change: transform;
+  max-width: 100%;
+  text-align: center;
+  line-height: 1.2;
 }
 .btn-primary::before {
   content: '';
@@ -92,7 +105,9 @@ a { color: inherit; }
 
 .btn-dark {
   position: relative;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-size: 0.75rem;
   letter-spacing: 0.25em;
   text-transform: uppercase;
@@ -102,6 +117,9 @@ a { color: inherit; }
   text-decoration: none;
   overflow: hidden;
   isolation: isolate;
+  max-width: 100%;
+  text-align: center;
+  line-height: 1.2;
 }
 .btn-dark::before {
   content: '';
@@ -164,4 +182,41 @@ a { color: inherit; }
 
 @media (max-width: 960px) {
   body { cursor: auto; }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --section-pad: clamp(64px, 18vw, 92px);
+  }
+
+  html {
+    scroll-padding-top: 72px;
+  }
+
+  .section-label {
+    gap: 12px;
+    letter-spacing: 0.22em;
+    line-height: 1.4;
+  }
+
+  .section-label::before {
+    width: 28px;
+  }
+
+  .section-title {
+    font-size: clamp(38px, 13vw, 56px);
+    line-height: 1;
+  }
+
+  .btn-primary,
+  .btn-dark {
+    width: 100%;
+    padding: 15px 22px;
+    letter-spacing: 0.16em;
+  }
+
+  .btn-outline {
+    letter-spacing: 0.16em;
+    line-height: 1.4;
+  }
 }

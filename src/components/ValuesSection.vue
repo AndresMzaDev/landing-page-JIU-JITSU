@@ -84,7 +84,8 @@ onMounted(() => {
 <style scoped>
 #values {
   position: relative;
-  height: 100vh;
+  min-height: 100vh;
+  min-height: 100svh;
   overflow: hidden;
   background: #444444;
   display: flex;
@@ -190,13 +191,25 @@ onMounted(() => {
 
 @media (max-width: 720px) {
   .values-photo {
+    width: 100vw;
     max-width: 100vw;
+    height: 100%;
+    object-fit: cover;
   }
   .values-label {
     left: 20px; bottom: 40px;
+    right: 20px;
   }
   .values-word {
     font-size: clamp(64px, 22vw, 120px);
+  }
+  .values-tagline {
+    font-size: clamp(26px, 10vw, 40px);
+  }
+}
+@media (max-width: 420px) {
+  .values-label .section-label {
+    letter-spacing: 0.16em;
   }
 }
 </style>

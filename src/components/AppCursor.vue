@@ -63,7 +63,7 @@ onBeforeUnmount(() => window.removeEventListener('mousemove', onMove))
 }
 .cursor-ring {
   width: 36px; height: 36px;
-  border: 1px solid rgba(184, 150, 62, 0.55);
+  border: 1px solid rgba(16, 36, 74, 0.55);
   margin: -18px 0 0 -18px;
   transition: width 0.35s cubic-bezier(0.2, 1, 0.3, 1),
               height 0.35s cubic-bezier(0.2, 1, 0.3, 1),
@@ -74,7 +74,7 @@ onBeforeUnmount(() => window.removeEventListener('mousemove', onMove))
 .cursor-ring.expand {
   width: 72px; height: 72px;
   margin: -36px 0 0 -36px;
-  background: rgba(184, 150, 62, 0.08);
+  background: rgba(16, 36, 74, 0.08);
   border-color: var(--gold);
 }
 @media (max-width: 960px) {

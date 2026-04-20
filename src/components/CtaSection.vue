@@ -80,25 +80,25 @@ onMounted(() => {
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
   font-family: 'Bebas Neue', sans-serif;
   font-size: clamp(120px, 18vw, 260px);
-  color: rgba(10,10,10,0.08); white-space: nowrap; pointer-events: none;
+  color: rgba(245,243,238,0.06); white-space: nowrap; pointer-events: none;
   letter-spacing: -0.02em; will-change: transform;
 }
 .cta-ring {
   position: absolute; top: 12%; right: 8%;
   width: 160px; height: 160px;
-  color: rgba(10,10,10,0.5);
+  color: rgba(245,243,238,0.45);
   will-change: transform;
   pointer-events: none;
 }
 .cta-inner { position: relative; z-index: 2; display: inline-block; }
 .cta-sub {
   font-size: 0.7rem; letter-spacing: 0.3em; text-transform: uppercase;
-  color: rgba(10,10,10,0.55); margin-bottom: 24px;
+  color: rgba(245,243,238,0.65); margin-bottom: 24px;
 }
 .cta-title {
   font-family: 'Bebas Neue', sans-serif;
   font-size: clamp(56px, 9vw, 140px);
-  line-height: 0.9; color: var(--black); margin-bottom: 48px;
+  line-height: 0.9; color: var(--white); margin-bottom: 48px;
 }
 .cta-btn {
   position: relative;
@@ -140,5 +140,35 @@ onMounted(() => {
 @media (max-width: 900px) {
   .cta-ring { width: 110px; height: 110px; right: 4%; }
   #cta { padding-inline: 20px; }
+}
+@media (max-width: 520px) {
+  #cta {
+    padding-block: 96px;
+  }
+  .cta-ring {
+    width: 86px;
+    height: 86px;
+    opacity: 0.7;
+  }
+  .cta-sub {
+    font-size: 0.64rem;
+    letter-spacing: 0.18em;
+    line-height: 1.5;
+  }
+  .cta-title {
+    font-size: clamp(48px, 15vw, 64px);
+    margin-bottom: 34px;
+  }
+  .cta-inner {
+    width: 100%;
+  }
+  .cta-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 18px 20px;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    line-height: 1.35;
+  }
 }
 </style>

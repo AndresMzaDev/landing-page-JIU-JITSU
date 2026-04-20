@@ -102,7 +102,7 @@ onMounted(() => {
 .code-number {
   font-family: 'Bebas Neue', sans-serif;
   font-size: clamp(160px, 25vw, 340px); line-height: 0.85;
-  color: transparent; -webkit-text-stroke: 2px rgba(184,150,62,0.14);
+  color: transparent; -webkit-text-stroke: 2px rgba(16,36,74,0.14);
   position: absolute; left: -20px; top: 50%; transform: translateY(-50%);
   pointer-events: none; will-change: transform;
 }
@@ -146,7 +146,7 @@ onMounted(() => {
   inset: 0;
   background:
     linear-gradient(160deg, rgba(10,10,10,0.12), rgba(10,10,10,0.45)),
-    linear-gradient(to top, rgba(184,150,62,0.12), rgba(184,150,62,0));
+    linear-gradient(to top, rgba(16,36,74,0.12), rgba(16,36,74,0));
   pointer-events: none;
 }
 .code-visual-tag {
@@ -158,5 +158,40 @@ onMounted(() => {
 @media (max-width: 960px) {
   #code753 { grid-template-columns: 1fr; gap: 60px; padding: var(--section-pad) 20px; }
   .code-digits { gap: 24px; }
+}
+@media (max-width: 560px) {
+  #code753 {
+    gap: 42px;
+  }
+  .phil-title {
+    font-size: clamp(42px, 14vw, 58px);
+    margin-bottom: 24px;
+  }
+  .code-text {
+    font-size: 0.92rem;
+    line-height: 1.78;
+  }
+  .code-digits {
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 40px;
+    padding-top: 24px;
+  }
+  .code-digits li {
+    justify-content: space-between;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(10,10,10,0.08);
+  }
+  .code-digits b {
+    letter-spacing: 0.16em;
+  }
+  .code-visual {
+    aspect-ratio: 4 / 5;
+  }
+  .code-visual-tag {
+    left: 16px;
+    bottom: 16px;
+    letter-spacing: 0.2em;
+  }
 }
 </style>

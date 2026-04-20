@@ -251,7 +251,7 @@ onMounted(() => {
 .kanji {
   position: absolute; bottom: 4%; left: 6%;
   font-family: serif; font-size: clamp(120px, 18vw, 240px);
-  color: rgba(184,150,62,0.1);
+  color: rgba(16,36,74,0.1);
   line-height: 1; pointer-events: none;
   will-change: transform; z-index: 3;
 }
@@ -271,7 +271,10 @@ onMounted(() => {
 @media (max-width: 960px) {
   #philosophy { grid-template-columns: 1fr; min-height: auto; }
   .phil-content { padding: var(--section-pad) 20px; }
-  .phil-img-col { height: 70vw; }
+  .phil-img-col {
+    height: min(78vw, 420px);
+    min-height: 260px;
+  }
   .phil-img-fade {
     background:
       linear-gradient(to top, var(--black) 0%, transparent 25%),
@@ -279,5 +282,43 @@ onMounted(() => {
   }
   .kanji { font-size: 22vw; }
   .phil-stats { gap: 20px; }
+}
+@media (max-width: 520px) {
+  .phil-title {
+    margin-bottom: 30px;
+  }
+  .phil-line {
+    font-size: clamp(44px, 15vw, 58px);
+  }
+  .phil-quote {
+    gap: 14px;
+  }
+  .phil-quote p,
+  .phil-text {
+    font-size: 0.88rem;
+    line-height: 1.75;
+  }
+  .phil-stats {
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 40px;
+  }
+  .stat-num {
+    font-size: 2.2rem;
+  }
+  .stat-label {
+    font-size: 0.56rem;
+    letter-spacing: 0.18em;
+  }
+  .stat-divider {
+    height: 38px;
+  }
+  .img-label {
+    right: 20px;
+    bottom: 20px;
+  }
+  .img-label span {
+    letter-spacing: 0.2em;
+  }
 }
 </style>

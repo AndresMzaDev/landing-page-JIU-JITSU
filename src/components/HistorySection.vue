@@ -125,7 +125,7 @@ onMounted(() => {
   font-size: clamp(100px, 14vw, 220px);
   line-height: 0.9;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(184,150,62,0.07);
+  -webkit-text-stroke: 1px rgba(16,36,74,0.07);
   text-align: right;
   padding-right: 40px;
   pointer-events: none;
@@ -148,7 +148,7 @@ onMounted(() => {
 }
 .timeline-progress {
   position: absolute; inset: 0;
-  background: linear-gradient(to bottom, var(--gold), rgba(184,150,62,0.1));
+  background: linear-gradient(to bottom, var(--gold), rgba(16,36,74,0.1));
   transform-origin: top;
 }
 .timeline-item {
@@ -158,13 +158,13 @@ onMounted(() => {
   position: relative;
   transition: background 0.4s;
 }
-.timeline-item:hover { background: rgba(184,150,62,0.03); }
+.timeline-item:hover { background: rgba(16,36,74,0.03); }
 .t-dot {
   position: absolute;
   left: -65px; top: 52px;
   width: 10px; height: 10px; border-radius: 50%;
   background: var(--gold);
-  box-shadow: 0 0 0 4px rgba(10,10,10,1), 0 0 0 5px rgba(184,150,62,0.3);
+  box-shadow: 0 0 0 4px rgba(10,10,10,1), 0 0 0 5px rgba(16,36,74,0.3);
   z-index: 2;
 }
 .t-year {

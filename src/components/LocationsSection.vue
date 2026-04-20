@@ -128,7 +128,7 @@ onMounted(() => {
 .loc-detail { font-size: 0.75rem; color: rgba(245,243,238,0.4); margin-top: 4px; }
 .loc-tag {
   font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase;
-  color: var(--gold); border: 1px solid rgba(184,150,62,0.3); padding: 4px 12px;
+  color: var(--gold); border: 1px solid rgba(16,36,74,0.3); padding: 4px 12px;
   transition: background 0.4s, color 0.4s;
 }
 .location-item:hover .loc-tag { background: var(--gold); color: var(--black); }
@@ -157,7 +157,7 @@ onMounted(() => {
   inset: 0;
   background:
     linear-gradient(160deg, rgba(10,10,10,0.16), rgba(10,10,10,0.54)),
-    linear-gradient(to top, rgba(184,150,62,0.12), rgba(184,150,62,0));
+    linear-gradient(to top, rgba(16,36,74,0.12), rgba(16,36,74,0));
   pointer-events: none;
 }
 .map-tag {
@@ -168,5 +168,46 @@ onMounted(() => {
 
 @media (max-width: 960px) {
   #locations { grid-template-columns: 1fr; gap: 48px; padding: var(--section-pad) 20px; }
+}
+@media (max-width: 600px) {
+  .loc-intro {
+    font-size: 0.88rem;
+    line-height: 1.75;
+  }
+  .location-list {
+    margin-top: 36px;
+  }
+  .location-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 22px 0;
+  }
+  .location-item:hover {
+    padding-left: 0;
+  }
+  .loc-arrow {
+    display: none;
+  }
+  .loc-name {
+    font-size: 1.05rem;
+  }
+  .loc-tag {
+    justify-self: start;
+    letter-spacing: 0.14em;
+  }
+  .loc-contact a {
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    letter-spacing: 0.08em;
+  }
+  .map-placeholder {
+    aspect-ratio: 4 / 5;
+  }
+  .map-tag {
+    left: 16px;
+    bottom: 16px;
+    letter-spacing: 0.2em;
+  }
 }
 </style>

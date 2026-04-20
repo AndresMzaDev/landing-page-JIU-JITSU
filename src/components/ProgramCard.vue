@@ -77,7 +77,7 @@ onBeforeUnmount(() => {
 }
 .prog-glow {
   position: absolute; inset: -40%; z-index: 0;
-  background: radial-gradient(circle at center, rgba(184,150,62,0.15), transparent 55%);
+  background: radial-gradient(circle at center, rgba(16,36,74,0.15), transparent 55%);
   opacity: 0; transition: opacity 0.4s;
   pointer-events: none;
 }
@@ -98,10 +98,10 @@ onBeforeUnmount(() => {
   position: absolute; top: 20px; right: 20px; line-height: 1;
   transition: color 0.4s, transform 0.5s;
 }
-.program-card:hover .prog-num { color: rgba(184,150,62,0.25); transform: translateZ(30px) translateY(-4px); }
+.program-card:hover .prog-num { color: rgba(16,36,74,0.25); transform: translateZ(30px) translateY(-4px); }
 .prog-icon {
   width: 56px; height: 56px;
-  border: 1px solid rgba(184,150,62,0.35); border-radius: 50%;
+  border: 1px solid rgba(16,36,74,0.35); border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
   margin-bottom: 32px; font-size: 1.2rem; color: var(--gold);
   position: relative; overflow: hidden;
@@ -146,4 +146,30 @@ onBeforeUnmount(() => {
   transition: transform 0.4s cubic-bezier(0.2, 1, 0.3, 1);
 }
 .prog-link:hover .prog-link-arrow { transform: translateX(8px); }
+
+@media (max-width: 640px) {
+  .program-card {
+    padding: 42px 24px 36px;
+  }
+  .prog-num {
+    font-size: 4rem;
+    top: 16px;
+    right: 16px;
+  }
+  .prog-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 24px;
+  }
+  .prog-title {
+    font-size: 2rem;
+  }
+  .prog-text {
+    margin-bottom: 30px;
+  }
+  .prog-link {
+    letter-spacing: 0.16em;
+    line-height: 1.35;
+  }
+}
 </style>
