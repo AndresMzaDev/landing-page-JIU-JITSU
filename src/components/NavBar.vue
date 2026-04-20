@@ -2,6 +2,7 @@
 import { onMounted, onUnmounted, ref, watch } from 'vue'
 import gsap from 'gsap'
 import { useMagnetic } from '@/composables/useMagnetic'
+import logoWhite from '@/assets/Valente_Brothers_Logo_Blanco.png'
 
 const navEl = ref<HTMLElement | null>(null)
 const ctaEl = ref<HTMLElement | null>(null)
@@ -68,7 +69,7 @@ onUnmounted(() => {
 <template>
   <nav ref="navEl" class="navbar" :class="{ 'menu-open': isMenuOpen }">
     <a href="#" class="nav-logo" data-cursor @click="closeMenu">
-      <span class="logo-v">V</span><span class="logo-rest">alente Brothers</span>
+      <img :src="logoWhite" alt="Valente Brothers" class="nav-logo__img">
     </a>
     <ul class="nav-links">
       <li v-for="link in navLinks" :key="link.href">
@@ -123,12 +124,18 @@ onUnmounted(() => {
 }
 .navbar:not(.is-scrolled) { mix-blend-mode: difference; }
 .nav-logo {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.4rem; letter-spacing: 0.15em;
-  color: var(--white); text-decoration: none;
-  display: inline-flex; align-items: baseline;
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  text-decoration: none;
+  line-height: 0;
 }
-.logo-v { color: var(--gold); }
+.nav-logo__img {
+  display: block;
+  width: auto;
+  height: 42px;
+  object-fit: contain;
+}
 .nav-links {
   display: flex; gap: 40px; list-style: none;
 }
@@ -192,8 +199,10 @@ onUnmounted(() => {
   .navbar:not(.is-scrolled) { mix-blend-mode: normal; }
   .nav-logo {
     max-width: calc(100vw - 92px);
-    font-size: 1.15rem;
-    line-height: 1;
+  }
+  .nav-logo__img {
+    max-width: 210px;
+    height: 36px;
   }
   .nav-links,
   .nav-cta {
